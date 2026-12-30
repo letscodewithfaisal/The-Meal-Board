@@ -163,6 +163,12 @@ async function checkout(b) {
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(cart),
     });
+    if (r.status === 503) {
+      b.disabled = false;
+      pending = false;
+      $("#error").textContent = "Ordering is currently unavailable.";
+      return;
+    }
     if (!r.ok) throw Error();
     let o = await r.json();
     cart = {};
@@ -184,6 +190,10 @@ async function orders() {
   try {
     let r = await fetch("/api/orders"),
       data = await r.json();
+    if (r.status === 503 && section === "My Orders") {
+      $("#grid").textContent = "Ordering is currently unavailable.";
+      return;
+    }
     if (section === "My Orders")
       $("#grid").innerHTML =
         data
