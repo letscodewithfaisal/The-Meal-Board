@@ -1,3 +1,11 @@
+# The Meal Board
+
+Use Node.js 24. Run `npm ci`, then `npm start` and visit http://localhost:3000. Run `npm test` for API tests.
+
+Edit sample dishes in server.js (USD cents). Menu photos from Unsplash are served locally. Favorites and cart use browser storage. Demo pickup orders are saved in restaurant.sqlite, with the latest 50 visible via a 30-day browser cookie. No payment or kitchen integration. Set PORT and DB_FILE to customize.
+
+The original project below is available at /recipes.html and depends on the external meals API.
+
 # The Line — FreeAPI Meals Listing Interface
 
 A meals/recipes browser built for the **FreeAPI: Meals Listing Interface** project (Web Dev Cohort 2026), themed like a kitchen order rail — each meal is a torn ticket you pull to read the full recipe.

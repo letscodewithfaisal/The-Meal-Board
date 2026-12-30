@@ -1,0 +1,28 @@
+{
+  "name": "the-meal-board",
+  "version": "1.0.0",
+  "description": "The Meal Board restaurant and recipe browser",
+  "main": "server.js",
+  "scripts": {
+    "test": "node --test",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/letscodewithfaisal/The-Meal-Board.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/letscodewithfaisal/The-Meal-Board/issues"
+  },
+  "homepage": "https://github.com/letscodewithfaisal/The-Meal-Board#readme",
+  "dependencies": {
+    "@fontsource/dm-sans": "^6.0.1",
+    "@fontsource/fraunces": "^6.0.2",
+    "lucide": "^1.96.0",
+    "prettier": "^3.10.3"
+  }
+}
